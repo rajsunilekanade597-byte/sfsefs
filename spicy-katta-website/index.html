@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spicy कट्टा</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🔥 The Spicy कट्टा</div>
+        <div class="cart-btn" onclick="toggleCart()">
+            Cart (<span id="count">0</span>)
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Hot & Spicy Chinese 🍜</h1>
+        <p>Order your favorite dishes instantly</p>
+    </section>
+
+    <!-- VEG -->
+    <section class="section">
+        <h2>Veg Menu</h2>
+        <div class="products">
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg">
+                <h3>Veg Fried Rice</h3>
+                <p>₹60 / ₹120</p>
+                <button onclick="addToCart('Veg Fried Rice',120)">Add</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg">
+                <h3>Veg Noodles</h3>
+                <p>₹60 / ₹120</p>
+                <button onclick="addToCart('Veg Noodles',120)">Add</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg">
+                <h3>Veg Manchurian</h3>
+                <p>₹50 / ₹100</p>
+                <button onclick="addToCart('Veg Manchurian',100)">Add</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NON VEG -->
+    <section class="section">
+        <h2>Non-Veg Menu</h2>
+        <div class="products">
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg">
+                <h3>Chicken Fried Rice</h3>
+                <p>₹120 / ₹240</p>
+                <button onclick="addToCart('Chicken Fried Rice',240)">Add</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg">
+                <h3>Chicken Noodles</h3>
+                <p>₹140 / ₹240</p>
+                <button onclick="addToCart('Chicken Noodles',240)">Add</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2097090/pexels-photo-2097090.jpeg">
+                <h3>Chicken Manchurian</h3>
+                <p>₹160 / ₹240</p>
+                <button onclick="addToCart('Chicken Manchurian',240)">Add</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CART -->
+    <div class="cart-panel" id="cartPanel">
+        <h2>Your Cart</h2>
+        <ul id="cartItems"></ul>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button onclick="clearCart()">Clear</button>
+        <button onclick="orderWhatsApp()">Order on WhatsApp</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
